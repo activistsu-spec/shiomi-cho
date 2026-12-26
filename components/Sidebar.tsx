@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { formatKm, haversineKm } from "@/lib/geo";
+import { banLabels } from "@/lib/port";
 import type { LatLon, Port } from "@/lib/types";
 
 export type KindFilter = "all" | "f" | "h";
@@ -263,6 +264,13 @@ export default function Sidebar({
                       </span>
                       <span className="shrink-0 text-[9px] text-ink-3">{item.badge}</span>
                     </span>
+                    {item.port && banLabels(item.port).length > 0 && (
+                      <span className="mt-0.5 block text-[10px] font-bold leading-tight text-signal">
+                        {banLabels(item.port)
+                          .map((b) => b.text)
+                          .join(" / ")}
+                      </span>
+                    )}
                     <span className="mt-0.5 block text-[10px] text-ink-3 truncate">{item.sub}</span>
                   </span>
                   {dist != null && (

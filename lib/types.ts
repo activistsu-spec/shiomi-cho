@@ -1,5 +1,22 @@
 export type PortKind = "f" | "h";
 
+export interface PortBanEntry {
+  /** 規制の範囲（どの防波堤・岸壁か、期間・魚種の限定など） */
+  scope: string;
+  /** 根拠となった公式ページのURL */
+  source: string;
+}
+
+/** 港の利用制限（2026-12-26に全333港を公式情報で確認） */
+export interface PortBan {
+  /** 立ち入り禁止区域有 */
+  access?: PortBanEntry;
+  /** 釣り禁止区域有（港全体の釣り禁止。枝幸港のみ） */
+  fishing?: PortBanEntry;
+  /** サケ・マス規制有（河口規制。魚種・期間限定） */
+  salmon?: PortBanEntry;
+}
+
 export interface Port {
   i: string;
   k: PortKind;
@@ -22,6 +39,7 @@ export interface Port {
   tide_station_distance_km?: number | null;
   forecast_area?: string;
   forecast_subarea?: string;
+  ban?: PortBan;
 }
 
 export interface PortDataset {

@@ -506,7 +506,13 @@
       "nearest_tide_station": "石狩新港",
       "tide_station_distance_km": 22.9,
       "forecast_area": "016000",
-      "forecast_subarea": "016010"
+      "forecast_subarea": "016010",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マス採捕禁止区域（厚田川河口：左200m・右100m、5/1〜8/31）。港自体の全面禁止ではない。",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F02729",
@@ -1144,7 +1150,13 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 20.4,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マスのみ：常呂川河口規制区域（河口左右1000m・沖合1000m）内は採捕禁止 6/1〜12/10。港は河口そのもの。他魚種は対象外。",
+          "source": "http://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F02723",
@@ -1166,7 +1178,13 @@
       "nearest_tide_station": "枝幸",
       "tide_station_distance_km": 38.4,
       "forecast_area": "013000",
-      "forecast_subarea": "013030"
+      "forecast_subarea": "013030",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マスのみ：幌内川河口規制区域（河口左右1000m・沖合1500m）内は採捕禁止 6/1〜12/10。港は河口に隣接。他魚種は対象外。",
+          "source": "http://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00124",
@@ -1452,7 +1470,13 @@
       "nearest_tide_station": "岩内",
       "tide_station_distance_km": 1.8,
       "forecast_area": "016000",
-      "forecast_subarea": "016030"
+      "forecast_subarea": "016030",
+      "ban": {
+        "access": {
+          "scope": "防波堤は原則関係者以外立入禁止（町公式、町内全域の港湾施設を対象）",
+          "source": "https://www.town.iwanai.hokkaido.jp/%e3%83%88%e3%83%94%e3%83%83%e3%82%af%e3%82%b9/%e6%b8%af%e6%b9%be%e6%96%bd%e8%a8%ad%e3%81%b8%e3%81%ae%e4%be%b5%e5%85%a5%e7%a6%81%e6%ad%a2%e5%8f%8a%e3%81%b3%e3%83%91%e3%83%88%e3%83%ad%e3%83%bc%e3%83%ab%e5%bc%b7%e5%8c%96%e3%81%ab%e3%81%a4%e3%81%84/"
+        }
+      }
     },
     {
       "i": "F02695",
@@ -1914,7 +1938,13 @@
       "nearest_tide_station": "十勝",
       "tide_station_distance_km": 36.5,
       "forecast_area": "015000",
-      "forecast_subarea": "015020"
+      "forecast_subarea": "015020",
+      "ban": {
+        "salmon": {
+          "scope": "歌別川河口規制（5/1〜11/30、サケ・マス採捕禁止）の範囲が港の一部（外側の西防波堤先端部・北防波堤外側）に及ぶ",
+          "source": "http://www.hidaka.pref.hokkaido.lg.jp/fs/1/3/2/2/6/1/3/9/_/261006_%E5%A0%B1%E9%81%93%E7%99%BA%E8%A1%A8.pdf"
+        }
+      }
     },
     {
       "i": "F00039",
@@ -2222,7 +2252,13 @@
       "nearest_tide_station": "十勝",
       "tide_station_distance_km": 20.0,
       "forecast_area": "015000",
-      "forecast_subarea": "015020"
+      "forecast_subarea": "015020",
+      "ban": {
+        "salmon": {
+          "scope": "猿留川河口規制（5/1〜11/30、サケ・マス採捕禁止、左右300m）の範囲が港内の一部に及ぶ",
+          "source": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/3/1/7/9/9/_/%E5%8C%97%E6%B5%B7%E9%81%93%E6%BC%81%E6%A5%AD%E8%AA%BF%E6%95%B4%E8%A6%8F%E5%89%87(%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%8F%E5%89%87%E7%AC%AC48%E5%8F%B7).pdf"
+        }
+      }
     },
     {
       "i": "F02797",
@@ -2266,7 +2302,13 @@
       "nearest_tide_station": "羅臼",
       "tide_station_distance_km": 29.9,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "港全体が漁業関係者以外立入禁止 8/1〜11/20（期間限定）。期間外の規制は不明。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        }
+      }
     },
     {
       "i": "F02704",
@@ -2772,7 +2814,13 @@
       "nearest_tide_station": "留萌",
       "tide_station_distance_km": 69.3,
       "forecast_area": "012000",
-      "forecast_subarea": "012020"
+      "forecast_subarea": "012020",
+      "ban": {
+        "salmon": {
+          "scope": "風連別川河口付近のサケ・マス規制のみ",
+          "source": "https://www.pref.hokkaido.lg.jp/fs/1/3/0/3/0/2/7/8/_/%E9%81%8A%E6%B3%B3%E7%A6%81%E6%AD%A2%E5%8C%BA%E5%9F%9FHP%E7%94%A8(R8.2.27).pdf"
+        }
+      }
     },
     {
       "i": "F02788",
@@ -3014,7 +3062,13 @@
       "nearest_tide_station": "浦河",
       "tide_station_distance_km": 36.9,
       "forecast_area": "015000",
-      "forecast_subarea": "015020"
+      "forecast_subarea": "015020",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マス採捕禁止区域（静内川河口：左右各1000m、5/1〜11/30）。港内の一部が範囲に含まれる。サケ・マス以外は可。",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00015",
@@ -3080,7 +3134,13 @@
       "nearest_tide_station": "十勝",
       "tide_station_distance_km": 8.4,
       "forecast_area": "014100",
-      "forecast_subarea": "014030"
+      "forecast_subarea": "014030",
+      "ban": {
+        "access": {
+          "scope": "港内の一部の防波堤・区域（公式資料に具体的な区域名の記載なし。メディアでは防波堤と記載）",
+          "source": "https://www.tokachi.pref.hokkaido.lg.jp/fs/1/1/6/9/8/9/8/9/_/%E3%80%906_6(%E9%87%91)%E3%81%AE%E8%A1%8C%E4%BA%8B%E3%80%91%E9%9F%B3%E8%AA%BF%E6%B4%A5%E6%BC%81%E6%B8%AF(%E5%BA%83%E5%B0%BE%E7%94%BA)%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%90%88%E5%90%8C%E5%95%93%E7%99%BA%E6%B4%BB%E5%8B%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6.pdf"
+        }
+      }
     },
     {
       "i": "F02701",
@@ -3168,7 +3228,13 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 3.1,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "北防波堤・南防波堤（看板設置箇所より沖側）。通年。",
+          "source": "https://www.city.abashiri.hokkaido.jp/uploaded/attachment/9149.pdf"
+        }
+      }
     },
     {
       "i": "F02734",
@@ -3190,7 +3256,13 @@
       "nearest_tide_station": "浦河",
       "tide_station_distance_km": 14.1,
       "forecast_area": "015000",
-      "forecast_subarea": "015020"
+      "forecast_subarea": "015020",
+      "ban": {
+        "salmon": {
+          "scope": "三石川河口規制（5/1〜6/30・9/1〜11/30、サケ・マス採捕禁止、左右500m）が港の一部に及ぶ",
+          "source": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/3/1/7/9/9/_/%E5%8C%97%E6%B5%B7%E9%81%93%E6%BC%81%E6%A5%AD%E8%AA%BF%E6%95%B4%E8%A6%8F%E5%89%87(%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%8F%E5%89%87%E7%AC%AC48%E5%8F%B7).pdf"
+        }
+      }
     },
     {
       "i": "F00100",
@@ -3256,7 +3328,13 @@
       "nearest_tide_station": "苫小牧東",
       "tide_station_distance_km": 11.7,
       "forecast_area": "015000",
-      "forecast_subarea": "015010"
+      "forecast_subarea": "015010",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マス採捕禁止区域（鵡川河口：左300m・右700m、5/1〜6/30・9/1〜12/10）。港は右岸側に近く範囲との線引きに注意。サケ・マス以外は可。",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00057",
@@ -3366,7 +3444,13 @@
       "nearest_tide_station": "江差",
       "tide_station_distance_km": 11.5,
       "forecast_area": "017000",
-      "forecast_subarea": "017020"
+      "forecast_subarea": "017020",
+      "ban": {
+        "salmon": {
+          "scope": "姫川河口付近（左右300m・沖合300m）で4月1日〜8月31日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00063",
@@ -3454,7 +3538,13 @@
       "nearest_tide_station": "稚内",
       "tide_station_distance_km": 16.5,
       "forecast_area": "011000",
-      "forecast_subarea": "011000"
+      "forecast_subarea": "011000",
+      "ban": {
+        "salmon": {
+          "scope": "河口付近のサケ・マス採捕のみ（5/1～8/31、増幌川河口：左右海岸各500m・沖合500m）。港全体の釣り禁止ではない",
+          "source": "http://www.souya.pref.hokkaido.lg.jp/fs/1/2/9/8/8/2/4/0/_/%E8%B3%87%E6%96%991.pdf"
+        }
+      }
     },
     {
       "i": "F02791",
@@ -3520,7 +3610,17 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 18.9,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "北防波堤先端部・第2北防波堤一部・東防波堤は立入禁止（令和4年9月16日〜、転落防止。規制線より先）。",
+          "source": "https://www.okhotsk.pref.hokkaido.lg.jp/ss/sis/127458.html"
+        },
+        "salmon": {
+          "scope": "サケ・マスのみ：常呂川河口規制区域（河口左右1000m・沖合1000m）内は採捕禁止 6/1〜12/10。",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F02662",
@@ -3608,7 +3708,17 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 32.6,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "防砂堤は通年立入禁止。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        },
+        "salmon": {
+          "scope": "斜里川河口規制区域（河口左右1000m・沖合1000m）内はサケ・マス採捕禁止 5/1〜12/10。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        }
+      }
     },
     {
       "i": "F02777",
@@ -3718,7 +3828,13 @@
       "nearest_tide_station": "羅臼",
       "tide_station_distance_km": 39.8,
       "forecast_area": "014100",
-      "forecast_subarea": "014010"
+      "forecast_subarea": "014010",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マスのみ：標津川河口規制区域（河口左右1000m・沖合1500m）内は採捕禁止 5/1〜11/30。港は河口に隣接。他魚種は対象外。",
+          "source": "http://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F02721",
@@ -3806,7 +3922,13 @@
       "nearest_tide_station": "石狩新港",
       "tide_station_distance_km": 43.5,
       "forecast_area": "016000",
-      "forecast_subarea": "016010"
+      "forecast_subarea": "016010",
+      "ban": {
+        "salmon": {
+          "scope": "浜益川河口付近のサケ・マス規制のみ",
+          "source": "https://www.pref.hokkaido.lg.jp/fs/1/3/0/3/0/2/7/8/_/%E9%81%8A%E6%B3%B3%E7%A6%81%E6%AD%A2%E5%8C%BA%E5%9F%9FHP%E7%94%A8(R8.2.27).pdf"
+        }
+      }
     },
     {
       "i": "F02694",
@@ -3828,7 +3950,13 @@
       "nearest_tide_station": "稚内",
       "tide_station_distance_km": 38.4,
       "forecast_area": "011000",
-      "forecast_subarea": "011000"
+      "forecast_subarea": "011000",
+      "ban": {
+        "salmon": {
+          "scope": "河口付近のサケ・マス採捕のみ（6/1～9/10、鬼志別川河口：左右海岸各300m・沖合 右100m／左300m）。港全体の釣り禁止ではない",
+          "source": "http://www.souya.pref.hokkaido.lg.jp/fs/1/2/9/8/8/2/4/0/_/%E8%B3%87%E6%96%991.pdf"
+        }
+      }
     },
     {
       "i": "F02719",
@@ -3850,7 +3978,13 @@
       "nearest_tide_station": "紋別",
       "tide_station_distance_km": 24.8,
       "forecast_area": "013000",
-      "forecast_subarea": "013030"
+      "forecast_subarea": "013030",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マスのみ：湧別川河口規制区域（河口左右1000m・沖合1000m）内は採捕禁止 6/1〜12/10。港は区域内に含まれる。他魚種は対象外。",
+          "source": "http://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F02787",
@@ -3916,7 +4050,13 @@
       "nearest_tide_station": "稚内",
       "tide_station_distance_km": 32.2,
       "forecast_area": "011000",
-      "forecast_subarea": "011000"
+      "forecast_subarea": "011000",
+      "ban": {
+        "salmon": {
+          "scope": "河口付近のサケ・マス採捕のみ（6/1～12/10、知来別川河口：左海岸200m・右海岸300m・沖合500m）。港全体の釣り禁止ではない",
+          "source": "http://www.souya.pref.hokkaido.lg.jp/fs/1/2/9/8/8/2/4/0/_/%E8%B3%87%E6%96%991.pdf"
+        }
+      }
     },
     {
       "i": "F00123",
@@ -4070,7 +4210,13 @@
       "nearest_tide_station": "枝幸",
       "tide_station_distance_km": 27.0,
       "forecast_area": "011000",
-      "forecast_subarea": "011000"
+      "forecast_subarea": "011000",
+      "ban": {
+        "salmon": {
+          "scope": "河口付近のサケ・マス採捕のみ（6/1～12/10、頓別川河口：左右海岸各1,000m・沖合1,000m）。港全体の釣り禁止ではない",
+          "source": "http://www.souya.pref.hokkaido.lg.jp/fs/1/2/9/8/8/2/4/0/_/%E8%B3%87%E6%96%991.pdf"
+        }
+      }
     },
     {
       "i": "F00020",
@@ -4400,7 +4546,13 @@
       "nearest_tide_station": "吉岡",
       "tide_station_distance_km": 3.6,
       "forecast_area": "017000",
-      "forecast_subarea": "017010"
+      "forecast_subarea": "017010",
+      "ban": {
+        "salmon": {
+          "scope": "福島川河口付近（左右500m・沖合500m）で9月1日〜12月10日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00129",
@@ -4840,7 +4992,13 @@
       "nearest_tide_station": "羅臼",
       "tide_station_distance_km": 0.5,
       "forecast_area": "014100",
-      "forecast_subarea": "014010"
+      "forecast_subarea": "014010",
+      "ban": {
+        "salmon": {
+          "scope": "サケ・マスのみ：羅臼川河口規制区域内は採捕禁止 6/1〜11/30。西防波堤は羅臼川沿い。他魚種は対象外。",
+          "source": "http://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F02753",
@@ -4862,7 +5020,13 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 9.0,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "湖口地区 東・西防波堤、二見ヶ岡地区 南防波堤、卯原内地区・能取地区 東・西防砂堤（いずれも看板・バリケード・ロープ設置箇所より沖側）。通年。",
+          "source": "https://www.city.abashiri.hokkaido.jp/uploaded/attachment/9149.pdf"
+        }
+      }
     },
     {
       "i": "F02691",
@@ -4884,7 +5048,13 @@
       "nearest_tide_station": "枝幸",
       "tide_station_distance_km": 67.3,
       "forecast_area": "012000",
-      "forecast_subarea": "012020"
+      "forecast_subarea": "012020",
+      "ban": {
+        "salmon": {
+          "scope": "遠別川河口付近のサケ・マス規制のみ",
+          "source": "https://www.pref.hokkaido.lg.jp/fs/1/3/0/3/0/2/7/8/_/%E9%81%8A%E6%B3%B3%E7%A6%81%E6%AD%A2%E5%8C%BA%E5%9F%9FHP%E7%94%A8(R8.2.27).pdf"
+        }
+      }
     },
     {
       "i": "F02682",
@@ -4950,7 +5120,13 @@
       "nearest_tide_station": "江差",
       "tide_station_distance_km": 8.5,
       "forecast_area": "017000",
-      "forecast_subarea": "017020"
+      "forecast_subarea": "017020",
+      "ban": {
+        "salmon": {
+          "scope": "天野川河口付近（左岸300m・右岸400m・沖合300m）で8月20日〜11月30日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00036",
@@ -4972,7 +5148,13 @@
       "nearest_tide_station": "函館",
       "tide_station_distance_km": 6.8,
       "forecast_area": "017000",
-      "forecast_subarea": "017010"
+      "forecast_subarea": "017010",
+      "ban": {
+        "salmon": {
+          "scope": "戸切地川河口付近（左岸600m・右岸700m・沖合500m）で9月1日〜12月10日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00097",
@@ -5324,7 +5506,17 @@
       "nearest_tide_station": "羅臼",
       "tide_station_distance_km": 18.3,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "南護岸・衛生管理エリアは通年立入禁止。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        },
+        "salmon": {
+          "scope": "西港内はペレケ川河口としてサケ・マス採捕禁止 8/1〜10/31。東港はサケ・マス釣り「ご遠慮ください」（町のお願い、禁止ではない）。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        }
+      }
     },
     {
       "i": "F00091",
@@ -6116,7 +6308,13 @@
       "nearest_tide_station": "函館",
       "tide_station_distance_km": 9.5,
       "forecast_area": "017000",
-      "forecast_subarea": "017010"
+      "forecast_subarea": "017010",
+      "ban": {
+        "salmon": {
+          "scope": "茂辺地川河口付近（左岸600m・右岸700m・沖合1000m）で9月1日〜12月10日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F00096",
@@ -6380,7 +6578,13 @@
       "nearest_tide_station": "室蘭",
       "tide_station_distance_km": 0.8,
       "forecast_area": "015000",
-      "forecast_subarea": "015010"
+      "forecast_subarea": "015010",
+      "ban": {
+        "access": {
+          "scope": "港湾施設の一部（国際船舶・港湾保安法に基づく立入制限区域。市がバリケード等で立ち入りを制限する範囲を図示）",
+          "source": "https://www.city.muroran.lg.jp/content/?content=933"
+        }
+      }
     },
     {
       "i": "H00813",
@@ -6446,7 +6650,17 @@
       "nearest_tide_station": "留萌",
       "tide_station_distance_km": 13.0,
       "forecast_area": "012000",
-      "forecast_subarea": "012020"
+      "forecast_subarea": "012020",
+      "ban": {
+        "access": {
+          "scope": "北防波堤（立入禁止）",
+          "source": "https://www.town.mashike.hokkaido.jp/menu/kakuka/kensetsu/pdf/kitabouhatei_kinshi.pdf"
+        },
+        "salmon": {
+          "scope": "暑寒別川河口付近のサケ・マス採捕禁止（5/1〜11/30、左右各500m・沖合500m）",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "H00818",
@@ -6468,7 +6682,13 @@
       "nearest_tide_station": "稚内",
       "tide_station_distance_km": 58.4,
       "forecast_area": "012000",
-      "forecast_subarea": "012020"
+      "forecast_subarea": "012020",
+      "ban": {
+        "salmon": {
+          "scope": "天塩川河口付近のサケ・マス規制のみ",
+          "source": "https://www.rumoi.pref.hokkaido.lg.jp/fs/1/3/0/8/4/4/5/5/_/R5nendo2.pdf"
+        }
+      }
     },
     {
       "i": "H00816",
@@ -6556,7 +6776,13 @@
       "nearest_tide_station": "岩内",
       "tide_station_distance_km": 1.2,
       "forecast_area": "016000",
-      "forecast_subarea": "016030"
+      "forecast_subarea": "016030",
+      "ban": {
+        "access": {
+          "scope": "防波堤などの港湾施設は原則関係者以外立入禁止。西防波堤はブロック等で侵入禁止措置済み",
+          "source": "https://www.town.iwanai.hokkaido.jp/%e3%83%88%e3%83%94%e3%83%83%e3%82%af%e3%82%b9/%e6%b8%af%e6%b9%be%e6%96%bd%e8%a8%ad%e3%81%b8%e3%81%ae%e4%be%b5%e5%85%a5%e7%a6%81%e6%ad%a2%e5%8f%8a%e3%81%b3%e3%83%91%e3%83%88%e3%83%ad%e3%83%bc%e3%83%ab%e5%bc%b7%e5%8c%96%e3%81%ab%e3%81%a4%e3%81%84/"
+        }
+      }
     },
     {
       "i": "H00009",
@@ -6600,7 +6826,17 @@
       "nearest_tide_station": "枝幸",
       "tide_station_distance_km": 0.6,
       "forecast_area": "011000",
-      "forecast_subarea": "011000"
+      "forecast_subarea": "011000",
+      "ban": {
+        "access": {
+          "scope": "港内全岸壁が工事作業ヤードでサケ釣り全面禁止（町曰く「枝幸港では、釣りを行う場所はありません」）。小型船溜り施設・衛生管理区域・工事作業ヤードは関係者以外立入禁止、砂浜も立入制限。令和8年度通年（2026/4/1〜2027/3/31）。",
+          "source": "https://www.esashi.jp/life/public_property/suisan.html"
+        },
+        "fishing": {
+          "scope": "港内全岸壁が工事作業ヤードでサケ釣り全面禁止（町曰く「枝幸港では、釣りを行う場所はありません」）。小型船溜り施設・衛生管理区域・工事作業ヤードは関係者以外立入禁止、砂浜も立入制限。令和8年度通年（2026/4/1〜2027/3/31）。",
+          "source": "https://www.esashi.jp/life/public_property/suisan.html"
+        }
+      }
     },
     {
       "i": "H00003",
@@ -6732,7 +6968,13 @@
       "nearest_tide_station": "瀬棚",
       "tide_station_distance_km": 1.0,
       "forecast_area": "017000",
-      "forecast_subarea": "017020"
+      "forecast_subarea": "017020",
+      "ban": {
+        "access": {
+          "scope": "岸壁・防波堤の一部。町公式の立入制限は2026年9月8日〜11月20日の期間限定（サケ釣りシーズン）。期間外の扱いは要確認",
+          "source": "https://www.town.setana.lg.jp/industry/suisanrinmu/post_1880.html"
+        }
+      }
     },
     {
       "i": "H00815",
@@ -6776,7 +7018,13 @@
       "nearest_tide_station": "白老",
       "tide_station_distance_km": 0.7,
       "forecast_area": "015000",
-      "forecast_subarea": "015010"
+      "forecast_subarea": "015010",
+      "ban": {
+        "access": {
+          "scope": "港湾区域全体（防波堤・護岸・ふ頭内岸壁）。釣り行為をはじめ関係者以外立入禁止。",
+          "source": "https://www.town.shiraoi.hokkaido.jp/docs/page2018110600018.html"
+        }
+      }
     },
     {
       "i": "H00814",
@@ -6820,7 +7068,13 @@
       "nearest_tide_station": "霧多布",
       "tide_station_distance_km": 0.6,
       "forecast_area": "014100",
-      "forecast_subarea": "014020"
+      "forecast_subarea": "014020",
+      "ban": {
+        "access": {
+          "scope": "港内の関係者以外立入禁止の区域（具体的な場所は町ページに記載なし）",
+          "source": "https://www.townhamanaka.jp/sangyou_shigoto/suisan/2025-0728-1137-23kouwan.html"
+        }
+      }
     },
     {
       "i": "H00821",
@@ -6886,7 +7140,13 @@
       "nearest_tide_station": "函館",
       "tide_station_distance_km": 1.9,
       "forecast_area": "017000",
-      "forecast_subarea": "017010"
+      "forecast_subarea": "017010",
+      "ban": {
+        "access": {
+          "scope": "港町埠頭（函館市港町2丁目）への関係者以外の立入禁止。2025年1月16日から座礁船の係留期間中。平常時のゲート開放は朝7時頃〜18時頃。",
+          "source": "https://www.city.hakodate.hokkaido.jp/citizensvoice/docs/2025012200017/"
+        }
+      }
     },
     {
       "i": "H00824",
@@ -6908,7 +7168,13 @@
       "nearest_tide_station": "十勝",
       "tide_station_distance_km": 1.4,
       "forecast_area": "014100",
-      "forecast_subarea": "014030"
+      "forecast_subarea": "014030",
+      "ban": {
+        "salmon": {
+          "scope": "広尾川河口規制（6/1〜11/30、サケ・マス採捕禁止、左右岸500m）が港周辺に及ぶ",
+          "source": "https://www.pref.hokkaido.lg.jp/fs/1/3/1/3/1/7/9/9/_/%E5%8C%97%E6%B5%B7%E9%81%93%E6%BC%81%E6%A5%AD%E8%AA%BF%E6%95%B4%E8%A6%8F%E5%89%87(%E4%BB%A4%E5%92%8C7%E5%B9%B4%E5%8C%97%E6%B5%B7%E9%81%93%E8%A6%8F%E5%89%87%E7%AC%AC48%E5%8F%B7).pdf"
+        }
+      }
     },
     {
       "i": "H00002",
@@ -6930,7 +7196,13 @@
       "nearest_tide_station": "小樽",
       "tide_station_distance_km": 1.3,
       "forecast_area": "016000",
-      "forecast_subarea": "016030"
+      "forecast_subarea": "016030",
+      "ban": {
+        "access": {
+          "scope": "北防波堤・南防波堤・島防波堤、色内埠頭の岸壁・護岸、勝納埠頭・港町・中央埠頭の一部（SOLAS保安区域）が立入禁止。勝納埠頭の一部では釣り可。",
+          "source": "https://www.city.otaru.lg.jp/docs/2026011900021/"
+        }
+      }
     },
     {
       "i": "H00830",
@@ -6974,7 +7246,13 @@
       "nearest_tide_station": "留萌",
       "tide_station_distance_km": 1.6,
       "forecast_area": "012000",
-      "forecast_subarea": "012020"
+      "forecast_subarea": "012020",
+      "ban": {
+        "access": {
+          "scope": "古丹浜・北岸・三泊の3ふ頭と港内全ての防波堤、三泊地区の一部区域",
+          "source": "https://www.e-rumoi.jp/keizai/kei_00017.html"
+        }
+      }
     },
     {
       "i": "H00826",
@@ -6996,7 +7274,13 @@
       "nearest_tide_station": "石狩新港",
       "tide_station_distance_km": 2.2,
       "forecast_area": "016000",
-      "forecast_subarea": "016010"
+      "forecast_subarea": "016010",
+      "ban": {
+        "access": {
+          "scope": "防波堤・消波ブロック・荷役ふ頭（SOLAS保安区域）など一部区域が立入禁止。釣り用に開放された施設はなし。一般開放施設（樽川プロムナード・中央西海浜・花畔ふ頭駐車場）では釣り可。",
+          "source": "https://www.ishikari-bay-newport.jp/wp-content/uploads/2019/06/1d7f27949215c16ed09d3780b7fe8370-1.pdf"
+        }
+      }
     },
     {
       "i": "H00808",
@@ -7062,7 +7346,13 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 0.9,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "既指定20施設（西防波堤・帽子岩付近、北防波堤、網走川河口護岸・突堤、西護岸、波除堤、東防波堤、第2ふ頭護岸、南防波堤、島防波堤、南外防波堤、新港船溜ほか）＋平成27年5月1日追加4施設（第5埠頭岸壁・荷捌地一部、第3物揚場・荷捌地一部）。違反は5万円以下の過料。",
+          "source": "https://www.city.abashiri.hokkaido.jp/soshiki/22/2472.html"
+        }
+      }
     },
     {
       "i": "H00829",
@@ -7084,7 +7374,13 @@
       "nearest_tide_station": "釧路",
       "tide_station_distance_km": 3.5,
       "forecast_area": "014100",
-      "forecast_subarea": "014020"
+      "forecast_subarea": "014020",
+      "ban": {
+        "access": {
+          "scope": "東港区 北防波堤・南外防波堤と西港区 南防波堤が立入禁止（釧路市港湾施設管理条例施行規則第16条第6号）。東港区 中央埠頭（東側4〜7号バース、西側-10m岸壁3号バース）および西港区 第1〜第4埠頭の一部岸壁はSOLAS立入制限区域",
+          "source": "https://www.city.kushiro.lg.jp/sangyou/umisora/1006541/1006542/1006546.html"
+        }
+      }
     },
     {
       "i": "F9326",
@@ -7108,7 +7404,13 @@
       "nearest_tide_station": "江差",
       "tide_station_distance_km": 8.5,
       "forecast_area": "017000",
-      "forecast_subarea": "017020"
+      "forecast_subarea": "017020",
+      "ban": {
+        "salmon": {
+          "scope": "天野川河口付近（左岸300m・右岸400m・沖合300m）で8月20日〜11月30日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F9328",
@@ -7132,7 +7434,13 @@
       "nearest_tide_station": "函館",
       "tide_station_distance_km": 6.8,
       "forecast_area": "017000",
-      "forecast_subarea": "017010"
+      "forecast_subarea": "017010",
+      "ban": {
+        "salmon": {
+          "scope": "戸切地川河口付近（左岸600m・右岸700m・沖合500m）で9月1日〜12月10日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F9331",
@@ -7204,7 +7512,13 @@
       "nearest_tide_station": "吉岡",
       "tide_station_distance_km": 23.2,
       "forecast_area": "017000",
-      "forecast_subarea": "017010"
+      "forecast_subarea": "017010",
+      "ban": {
+        "salmon": {
+          "scope": "知内川河口付近（左右1000m・沖合1000m）で9月1日〜12月10日にサケ・マス採捕禁止",
+          "source": "https://www.pref.hokkaido.lg.jp/sr/ggk/ggs/turi-r-m/rule-manner.html"
+        }
+      }
     },
     {
       "i": "F9337",
@@ -7276,7 +7590,17 @@
       "nearest_tide_station": "網走",
       "tide_station_distance_km": 56.4,
       "forecast_area": "013000",
-      "forecast_subarea": "013010"
+      "forecast_subarea": "013010",
+      "ban": {
+        "access": {
+          "scope": "南護岸・衛生管理エリアは通年立入禁止。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        },
+        "salmon": {
+          "scope": "西港内はペレケ川河口としてサケ・マス採捕禁止 8/1〜10/31。東港はサケ・マス釣り「ご遠慮ください」（町のお願い、禁止ではない）。",
+          "source": "https://www.town.shari.hokkaido.jp/soshikikarasagasu/suisanrinmu/suisan/fishing/3365.html"
+        }
+      }
     },
     {
       "i": "F9342",
@@ -7344,7 +7668,13 @@
       "nearest_tide_station": "苫小牧西",
       "tide_station_distance_km": 1.6,
       "forecast_area": "015000",
-      "forecast_subarea": "015010"
+      "forecast_subarea": "015010",
+      "ban": {
+        "access": {
+          "scope": "防波堤・離岸堤・波消しブロック・ふ頭岸壁は立入禁止。釣り可は北ふ頭（キラキラ公園）・入船公園・勇払マリーナのみ。公園では投げ釣り禁止、緑地に隣接する岸壁では釣り禁止。",
+          "source": "https://www.jptmk.com/"
+        }
+      }
     },
     {
       "i": "H00836",
@@ -7366,7 +7696,13 @@
       "nearest_tide_station": "苫小牧東",
       "tide_station_distance_km": 1.1,
       "forecast_area": "015000",
-      "forecast_subarea": "015010"
+      "forecast_subarea": "015010",
+      "ban": {
+        "access": {
+          "scope": "一本防波堤（有料海釣り施設、4〜11月初旬の土日祝のみ営業）以外は釣り不可・立入禁止。発電所フェンス前は公式リスト外。",
+          "source": "https://www.jptmk.com/"
+        }
+      }
     }
   ]
 }

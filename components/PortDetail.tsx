@@ -8,7 +8,7 @@ import RouteSection from "./RouteSection";
 import WindTideButton from "./WindTideButton";
 import { formatCoord, formatKm, haversineKm } from "@/lib/geo";
 import { fetchRouteDirect } from "@/lib/route-client";
-import { portTitle, portTypeLabel } from "@/lib/port";
+import { portTitle, portTypeLabel, banLabels } from "@/lib/port";
 import { regionName, seasonMatches } from "@/lib/fish";
 import type { FishDataset, JmaWeatherResponse, LatLon, Port, RouteResponse, TideInfo } from "@/lib/types";
 
@@ -204,6 +204,15 @@ export default function PortDetail({
             <h2 className="mt-1 font-display text-[24px] leading-tight tracking-tight break-words">
               {portTitle(port)}
             </h2>
+            {banLabels(port).length > 0 && (
+              <div className="mt-1 flex items-center gap-1.5 flex-wrap">
+                {banLabels(port).map((b) => (
+                  <span key={b.key} className="text-[11px] font-bold leading-tight text-signal">
+                    {b.text}
+                  </span>
+                ))}
+              </div>
+            )}
             <div className="mt-1 flex items-center gap-2 flex-wrap text-[10px] text-ink-3">
               <span className="num">{formatCoord(port.la, port.lo)}</span>
               {distance != null && (
@@ -233,6 +242,82 @@ export default function PortDetail({
       </header>
 
       <div className="flex-1 overflow-y-auto scroll-thin px-4 py-3 space-y-5">
+        {port.ban && (
+          <section aria-labelledby="ban-heading">
+            <div className="flex items-center gap-2">
+              <h3 id="ban-heading" className="eyebrow">
+                利用制限
+              </h3>
+              <span className="flex-1 h-px bg-rule" />
+            </div>
+            <div className="mt-2 space-y-2">
+              {port.ban.access && (
+                <div>
+                  <p className="text-[12px] font-bold text-signal">立ち入り禁止区域有</p>
+                  <p className="mt-0.5 text-[11.5px] leading-relaxed text-ink-2">
+                    {port.ban.access.scope}
+                  </p>
+                  <p className="mt-0.5 text-[10px] text-ink-3">
+                    出典：{" "}
+                    <a
+                      href={port.ban.access.source}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline underline-offset-2"
+                    >
+                      公式ページ
+                    </a>{" "}
+                    （2026-12-26確認）
+                  </p>
+                </div>
+              )}
+              {port.ban.fishing && (
+                <div>
+                  <p className="text-[12px] font-bold text-signal">釣り禁止区域有</p>
+                  <p className="mt-0.5 text-[11.5px] leading-relaxed text-ink-2">
+                    {port.ban.fishing.scope}
+                  </p>
+                  <p className="mt-0.5 text-[10px] text-ink-3">
+                    出典：{" "}
+                    <a
+                      href={port.ban.fishing.source}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline underline-offset-2"
+                    >
+                      公式ページ
+                    </a>{" "}
+                    （2026-12-26確認）
+                  </p>
+                </div>
+              )}
+              {port.ban.salmon && (
+                <div>
+                  <p className="text-[12px] font-bold text-signal">サケ・マス規制有</p>
+                  <p className="mt-0.5 text-[11.5px] leading-relaxed text-ink-2">
+                    {port.ban.salmon.scope}
+                  </p>
+                  <p className="mt-0.5 text-[10px] text-ink-3">
+                    出典：{" "}
+                    <a
+                      href={port.ban.salmon.source}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="underline underline-offset-2"
+                    >
+                      公式ページ
+                    </a>{" "}
+                    （2026-12-26確認）
+                  </p>
+                </div>
+              )}
+              <p className="text-[10px] leading-relaxed text-ink-3">
+                制限のない港も、公式情報が見つからなかっただけの場合があります。現地の看板・標識を必ず確認してください。
+              </p>
+            </div>
+          </section>
+        )}
+
         <FishSection
           matches={matches}
           month={month}
