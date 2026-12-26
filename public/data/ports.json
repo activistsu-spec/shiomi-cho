@@ -8,12 +8,12 @@
     "license": "OpenStreetMap contributors, ODbL"
   },
   "counts": {
-    "fishing": 296,
+    "fishing": 295,
     "harbor": 38,
-    "total": 334,
+    "total": 333,
     "osm": 238,
     "current_shiomicho": 0,
-    "none": 1,
+    "none": 0,
     "osm_verified": 31,
     "osm_verified_kept": 64
   },
@@ -7109,30 +7109,6 @@
       "tide_station_distance_km": 8.5,
       "forecast_area": "017000",
       "forecast_subarea": "017020"
-    },
-    {
-      "i": "F9327",
-      "k": "f",
-      "n": "余市",
-      "p": "北海道",
-      "pc": "01",
-      "r": "hokkaido",
-      "t": "1",
-      "tc": 1,
-      "a": "北海道",
-      "la": null,
-      "lo": null,
-      "code": "1112040",
-      "coord_source": "none",
-      "osm_feature": "",
-      "distance_from_current_m": "",
-      "old_name": false,
-      "deferred": true,
-      "note": "座標なしのため後回し。同名の現行港がなく、改称・統合先の対応付けが必要。",
-      "nearest_tide_station": "",
-      "tide_station_distance_km": null,
-      "forecast_area": null,
-      "forecast_subarea": null
     },
     {
       "i": "F9328",
