@@ -173,10 +173,11 @@ export default function LeafletMap({
     if (!holderRef.current || mapRef.current) return;
 
     // 北海道のみ：初期表示も移動範囲も北海道に限る
-    // 西は渡島大島（139.38）まで入るよう広めにとる
+    // 東は(旧)珸瑤瑁（145.81）、西は渡島大島（139.38）まで入るよう広めにとる。
+    // 港を選んだときに港が画面の中心に来るよう、端の港の外側に1度ほどの余裕をとる
     const HOKKAIDO_BOUNDS: [[number, number], [number, number]] = [
-      [41.0, 139.2],
-      [45.7, 146.0],
+      [41.0, 138.5],
+      [45.7, 147.0],
     ];
     const map = L.map(holderRef.current, {
       center: [43.4, 142.9],

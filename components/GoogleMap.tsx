@@ -185,7 +185,9 @@ export default function GoogleMap({
           minZoom: 6,
           maxZoom: 18,
           restriction: {
-            latLngBounds: { north: 45.7, south: 41.0, east: 146.0, west: 139.2 },
+            // 港を選んだときに港が画面の中心に来るよう、端の港の外側に1度ほどの余裕をとる
+            // （東は(旧)珸瑤瑁145.81、西は渡島大島139.38）
+            latLngBounds: { north: 45.7, south: 41.0, east: 147.0, west: 138.5 },
             strictBounds: true,
           },
           mapId,
