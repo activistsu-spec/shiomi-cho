@@ -1,8 +1,37 @@
+"use client";
+
+import { useState } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 
 const TYPES = ["感想", "間違いの指摘", "掲載の相談", "その他"];
 
 export default function ContactPage() {
+  const router = useRouter();
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setError("");
+    setSending(true);
+    try {
+      const body = new URLSearchParams(new FormData(e.currentTarget) as unknown as Record<string, string>);
+      body.set("form-name", "contact");
+      const res = await fetch("/__forms", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: body.toString(),
+      });
+      if (!res.ok) throw new Error(`送信に失敗しました（${res.status}）`);
+      router.push("/contact/thanks");
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "送信に失敗しました。時間をおいて、もう一度お試しください。");
+    } finally {
+      setSending(false);
+    }
+  }
+
   return (
     <main className="min-h-dvh bg-paper chart-paper">
       <div className="mx-auto max-w-2xl px-5 py-10 sm:py-14">
@@ -24,7 +53,8 @@ export default function ContactPage() {
           method="POST"
           data-netlify="true"
           data-netlify-honeypot="bot-field"
-          action="/contact/thanks"
+          action="/__forms"
+          onSubmit={onSubmit}
           className="mt-8 space-y-5"
         >
           <input type="hidden" name="form-name" value="contact" />
@@ -97,11 +127,18 @@ export default function ContactPage() {
             送られた個人情報は、返信と内容の確認のためだけに使い、ほかの目的には使いません。
           </p>
 
+          {error && (
+            <p role="alert" className="border border-signal/40 bg-paper-2 px-3 py-2 text-[13px] text-signal">
+              {error}
+            </p>
+          )}
+
           <button
             type="submit"
-            className="border border-teal bg-teal px-5 py-2 text-[13.5px] text-paper-2 transition-colors hover:bg-teal-2"
+            disabled={sending}
+            className="border border-teal bg-teal px-5 py-2 text-[13.5px] text-paper-2 transition-colors hover:bg-teal-2 disabled:opacity-50"
           >
-            送信する
+            {sending ? "送信中…" : "送信する"}
           </button>
         </form>
       </div>

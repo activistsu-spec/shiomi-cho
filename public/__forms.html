@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><title>forms</title></head>
+<body>
+<!--
+  Netlify Forms の検出用ファイル（利用者は見ません）。
+  Next.js のページは静的な HTML として出ないため、data-netlify の属性だけでは
+  Netlify がフォームを見つけられず、ビルドが止まります。
+  このファイルに同じ名前・同じ項目のフォームを置くことで、デプロイ時に検出されます。
+  実際の送信は /contact のフォームから fetch で /__forms へ送ります。
+-->
+<form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="contact">
+  <input type="text" name="name">
+  <input type="email" name="email">
+  <select name="type">
+    <option>感想</option>
+    <option>間違いの指摘</option>
+    <option>掲載の相談</option>
+    <option>その他</option>
+  </select>
+  <textarea name="message"></textarea>
+  <input type="text" name="bot-field">
+</form>
+</body>
+</html>
