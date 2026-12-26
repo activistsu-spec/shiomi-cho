@@ -281,6 +281,18 @@ export default function Sidebar({
           </li>
         )}
       </ul>
+      <footer className="shrink-0 border-t border-rule px-4 py-3 text-[10.5px] leading-relaxed text-ink-3">
+        <p>
+          <a href="/privacy" className="text-teal hover:underline">
+            プライバシーポリシー
+          </a>
+          <span className="mx-1.5">·</span>
+          <a href="/contact" className="text-teal hover:underline">
+            お問い合わせ
+          </a>
+        </p>
+        <p className="mt-1">港データ：OpenStreetMap・水産庁 漁港一覧 ／ 潮位：気象庁 潮位表 ／ 天気：気象庁ホームページ</p>
+      </footer>
     </div>
   );
 }
