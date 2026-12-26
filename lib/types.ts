@@ -74,6 +74,8 @@ export interface Species {
   tackle: string;
   tip: string;
   caution?: string;
+  /** 道南のみで釣れる魚（道央・道北・道東では釣れない）。一覧に「道南のみ」の目印を付ける */
+  dounan_only?: boolean;
   season: Record<string, number[]>;
   peak?: Record<string, number[]>;
   rating: number;

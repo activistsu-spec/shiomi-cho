@@ -28,6 +28,11 @@ function SpeciesRow({ match }: { match: SeasonMatch }) {
         <span className="flex-1 min-w-0">
           <span className="flex items-baseline gap-1.5 flex-wrap">
             <span className="font-display text-[15px] leading-tight">{s.name}</span>
+            {s.dounan_only && (
+              <span className="text-[9px] tracking-wider px-1 py-[1px] border border-signal/60 text-signal rounded-[1px] font-semibold">
+                道南のみ
+              </span>
+            )}
             {match.isPeak && match.rating >= 4 && (
               <span className="text-[9px] tracking-wider px-1 py-[1px] bg-signal text-paper-2 rounded-[1px] font-semibold">
                 最盛期

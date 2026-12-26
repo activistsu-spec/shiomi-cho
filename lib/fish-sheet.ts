@@ -34,6 +34,7 @@ const META_KEYS: Record<string, string[]> = {
   tackle: ["仕掛け", "タックル", "tackle"],
   tip: ["コツ", "ワンポイント", "tip"],
   caution: ["注意", "caution"],
+  dounan_only: ["道南のみ", "dounan_only"],
   rating: ["評価", "期待度", "rating"],
 };
 
@@ -194,6 +195,7 @@ export function sheetRowsToSpecies(
     tackle: findColumn(header, META_KEYS.tackle),
     tip: findColumn(header, META_KEYS.tip),
     caution: findColumn(header, META_KEYS.caution),
+    dounan_only: findColumn(header, META_KEYS.dounan_only),
     rating: findColumn(header, META_KEYS.rating),
   };
 
@@ -243,6 +245,8 @@ export function sheetRowsToSpecies(
     const rating = Number.isFinite(ratingRaw) && ratingRaw >= 1 && ratingRaw <= 5 ? Math.round(ratingRaw) : 3;
 
     const caution = col.caution >= 0 ? (row[col.caution] ?? "").trim() : "";
+    const dounanOnly =
+      col.dounan_only >= 0 ? ["1", "○", "〇", "true", "yes"].includes((row[col.dounan_only] ?? "").trim().toLowerCase()) : false;
 
     species.push({
       id,
@@ -256,6 +260,7 @@ export function sheetRowsToSpecies(
       tackle: (col.tackle >= 0 ? row[col.tackle] : "")?.trim() || "",
       tip: (col.tip >= 0 ? row[col.tip] : "")?.trim() || "",
       ...(caution ? { caution } : {}),
+      ...(dounanOnly ? { dounan_only: true } : {}),
       season,
       ...(Object.keys(peak).length ? { peak } : {}),
       rating,
